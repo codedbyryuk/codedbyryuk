@@ -5,7 +5,7 @@
 
 # FAHIM AKHTAR
 
-[<img src="https://i.pinimg.com/736x/1a/50/b7/1a50b74e4710fab572fd46845c729025.jpg" width="480" />]
+<img src="https://i.pinimg.com/736x/1a/50/b7/1a50b74e4710fab572fd46845c729025.jpg" width="100%" />
 
 ### DEVELOPER · BUILDER · OPEN SOURCE ENTHUSIAST
 
