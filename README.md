@@ -66,12 +66,8 @@ currently: Building & experimenting
 </table>
 
 
-## `03` — SELECTED PROJECTS
 
-<div width="100%">
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+## `03` — SELECTED PROJECTS
 
 ### STASH
 
@@ -81,8 +77,7 @@ A toolkit for file organization, project management and workflow automation.
 
 <a href="https://github.com/codedbyryuk/stash"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-F28B35?style=flat-square&logo=github&logoColor=black" /></a>
 
-</td>
-<td width="50%" valign="top">
+---
 
 ### VAULTIC
 
@@ -92,10 +87,7 @@ A desktop file manager project built with Go.
 
 <a href="https://github.com/codedbyryuk/vaultic"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-F28B35?style=flat-square&logo=github&logoColor=black" /></a>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+---
 
 ### CLI-CRAFT
 
@@ -105,8 +97,7 @@ A terminal-based Minecraft launcher with Modrinth modpack support.
 
 <a href="https://github.com/codedbyryuk/CLI-Craft"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-F28B35?style=flat-square&logo=github&logoColor=black" /></a>
 
-</td>
-<td width="50%" valign="top">
+---
 
 ### HANGMAN-CPP
 
@@ -116,10 +107,6 @@ A Hangman game built using C++.
 
 <a href="https://github.com/codedbyryuk/hangman-cpp"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-F28B35?style=flat-square&logo=github&logoColor=black" /></a>
 
-</td>
-</tr>
-</table>
-</div>
 
 
 ## `04` — TECHNICAL ARSENAL
