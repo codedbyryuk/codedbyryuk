@@ -13,18 +13,13 @@
 
 <br/>
 
-<a href="https://github.com/codedbyryuk">
-<img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" />
-</a>
-<a href="https://codedbyryuk.pages.dev">
-<img src="https://img.shields.io/badge/Website-F28B35?style=flat-square&logo=googlechrome&logoColor=black" />
-</a>
-<a href="https://instagram.com/codedbyryuk">
-<img src="https://img.shields.io/badge/Instagram-111111?style=flat-square&logo=instagram&logoColor=E4405F" />
-</a>
-<a href="https://x.com/codedbyryuk">
-<img src="https://img.shields.io/badge/X-111111?style=flat-square&logo=x&logoColor=white" />
-</a>
+<a href="https://github.com/codedbyryuk"><img src="https://img.shields.io/badge/GITHUB-181818?style=for-the-badge&logo=github&logoColor=F28B35" /></a>
+&nbsp;
+<a href="https://codedbyryuk.pages.dev"><img src="https://img.shields.io/badge/PORTFOLIO-F28B35?style=for-the-badge&logo=googlechrome&logoColor=111111" /></a>
+&nbsp;
+<a href="https://instagram.com/codedbyryuk"><img src="https://img.shields.io/badge/INSTAGRAM-181818?style=for-the-badge&logo=instagram&logoColor=F28B35" /></a>
+&nbsp;
+<a href="https://x.com/codedbyryuk"><img src="https://img.shields.io/badge/X-181818?style=for-the-badge&logo=x&logoColor=F28B35" /></a>
 
 </div>
 
@@ -64,6 +59,7 @@ interests:
   - Literature
 currently: Building & experimenting
 ```
+- **Building**: [grydle](https://grydle.pages.dev)
 
 </td>
 </tr>
@@ -150,9 +146,6 @@ A Hangman game built using C++.
 
 <div align="center">
 
-
-
-
 <div align="center">
   <a href="https://github.com/codedbyryuk">
     <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=codedbyryuk&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=F28B35&icon_color=F28B35&text_color=CCCCCC&rank_icon=github&card_width=400&hide=contribs" />
@@ -161,18 +154,11 @@ A Hangman game built using C++.
   </a>
 </div>
 
-
-
-
-
 <br/><br/>
-
 
 <img width="98%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=codedbyryuk&bg_color=0D0D0D&color=F28B35&line=F28B35&point=FFFFFF&area=true&hide_border=true" />
 
-
 </div>
-
 
 ---
 
