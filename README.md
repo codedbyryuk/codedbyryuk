@@ -1,51 +1,185 @@
-# Hi 👋 My name is Fahim
-I've been learning to code for 4 years. I started with web development, learning the ropes of UI/UX and frontend scripting. Over time, that morphed into a broader passion for software engineering, leading me to dive deep into backend architecture, database management, and low-level systems programming. I enjoy exploring how logic translates into the applications we use daily.
 
-## Here is a quick look at what I bring to the table:
+<div align="center">
 
-🌐 Frontend Development: HTML5, CSS3, JavaScript, React.js, Next.js, Typescript
+<br/>
 
-📱 App Development: React Native
+# FAHIM AKHTAR
 
-⚙️ Backend & Databases: Node.js, SQL
+<img src="https://i.pinimg.com/originals/e1/7a/b9/e17ab9681bec36303a67cd0e13a7b170.gif" width="480" />
 
-🛠️ Systems & Scripting: C, C++, Java, Python, GO
+### DEVELOPER · BUILDER · OPEN SOURCE ENTHUSIAST
 
-🌍  I'm based in India. <br/>
-🖥️  See my portfolio at [Portfolio](http://codedbyryuk.pages.dev).<br/>
-✉️  You can contact me at codedbyryuk@gmail.com <br/>
-🚀  I'm currently working on [Grydle](http://grydle.pages.dev).<br/>
-🧠  I'm learning a new language, GO. <br/>
-🤝  I'm open to collaborating on any project that is within my scope.
+*I build software, experiment with ideas, and make things useful.*
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/codedbyryuk) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/codedbyryuk) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/codedbyryuk) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:codedbyryuk@gmail.com) 
+<br/>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=codedbyryuk&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/> <br/>
-![](https://streak-stats.demolab.com/?user=codedbyryuk&theme=tokyonight&hide_border=false)<br/><br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=codedbyryuk&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<a href="https://github.com/codedbyryuk">
+<img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" />
+</a>
+<a href="https://codedbyryuk.pages.dev">
+<img src="https://img.shields.io/badge/Website-F28B35?style=flat-square&logo=googlechrome&logoColor=black" />
+</a>
+<a href="https://instagram.com/codedbyryuk">
+<img src="https://img.shields.io/badge/Instagram-111111?style=flat-square&logo=instagram&logoColor=E4405F" />
+</a>
+<a href="https://x.com/codedbyryuk">
+<img src="https://img.shields.io/badge/X-111111?style=flat-square&logo=x&logoColor=white" />
+</a>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=codedbyryuk&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<table>
+<tr>
+<td width="65%" valign="top">
 
-###
+## `01` — ABOUT ME
 
-<h1 align="left"></h1>
+Hey, I'm Fahim.
 
-###
+A self-taught developer interested in building high-utility software, developer tools and community-driven projects.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sovern-dev/sovern-dev/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sovern-dev/sovern-dev/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/sovern-dev/sovern-dev/output/pacman-contribution-graph.svg">
-</picture>
+I enjoy working across different areas of software engineering, from command-line applications to web development.
 
-###
+**Currently interested in:**
+- Developer tooling & automation
+- Systems programming
+- Open-source ecosystems
+- Software architecture
+
+</td>
+<td width="35%" valign="top">
+
+## `02` — A LITTLE ABOUT ME
+
+```yaml
+name: Fahim Akhtar
+location: India
+occupation: Self-taught Developer
+interests:
+  - Software
+  - Open Source
+  - Music
+  - Literature
+currently: Building & experimenting
+```
+
+</td>
+</tr>
+</table>
+
+## `03` — SELECTED PROJECTS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### STASH
+
+A toolkit for file organization, project management and workflow automation.
+
+`PYTHON` `CLI` `AUTOMATION`
+
+<a href="https://github.com/codedbyryuk/stash">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-F28B35?style=flat-square&logo=github&logoColor=black" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### VAULTIC
+
+A desktop file manager project built with Go.
+
+`GO` `DESKTOP`
+
+<a href="https://github.com/codedbyryuk/vaultic">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-F28B35?style=flat-square&logo=github&logoColor=black" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### CLI-CRAFT
+
+A terminal-based Minecraft launcher with Modrinth modpack support.
+
+`PYTHON` `GAMING` `CLI`
+
+<a href="https://github.com/codedbyryuk/CLI-Craft">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-F28B35?style=flat-square&logo=github&logoColor=black" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### HANGMAN-CPP
+
+A Hangman game built using C++.
+
+`C++` `GAME DEVELOPMENT`
+
+<a href="https://github.com/codedbyryuk/hangman-cpp">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-F28B35?style=flat-square&logo=github&logoColor=black" />
+</a>
+
+</td>
+</tr>
+</table>
+
+## `04` — TECHNICAL ARSENAL
+
+**LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=python,go,c,cpp,java,js,ts&theme=dark" />
+
+**FRAMEWORKS & DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,reactnative,nodejs,html,css,tailwind&theme=dark" />
+
+**TOOLS & ENVIRONMENT**
+
+<img src="https://skillicons.dev/icons?i=linux,arch,git,github,vscode,firebase,cloudflare&theme=dark" />
+
+---
+
+## `05` — GITHUB / ANALYTICS
+
+<div align="center">
+
+
+
+
+<div align="center">
+  <a href="https://github.com/codedbyryuk">
+    <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=codedbyryuk&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=F28B35&icon_color=F28B35&text_color=CCCCCC&rank_icon=github&card_width=400&hide=contribs" />
+  </a><a href="https://github.com/codedbyryuk">
+    <img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=codedbyryuk&layout=compact&langs_count=6&hide_border=true&bg_color=0D0D0D&title_color=F28B35&text_color=CCCCCC&card_width=400" />
+  </a>
+</div>
+
+
+
+
+
+<br/><br/>
+
+
+<img width="98%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=codedbyryuk&bg_color=0D0D0D&color=F28B35&line=F28B35&point=FFFFFF&area=true&hide_border=true" />
+
+
+</div>
+
+
+---
+
+<div align="center">
+
+**Thanks for stopping by.**
+
+<sub>© 2026 FAHIM AKHTAR</sub>
+
+</div>
