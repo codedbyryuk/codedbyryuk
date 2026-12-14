@@ -79,13 +79,13 @@ A toolkit for file organization, project management and workflow automation.
 
 ---
 
-### VAULTIC
+### LINETTY
 
-A desktop file manager project built with Go.
+A TUI based chatting application.
 
-`GO` `DESKTOP`
+`GO` `TUI`
 
-<a href="https://github.com/codedbyryuk/vaultic"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-F28B35?style=flat-square&logo=github&logoColor=black" /></a>
+<a href="https://github.com/codedbyryuk/linetty"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-F28B35?style=flat-square&logo=github&logoColor=black" /></a>
 
 ---
 
