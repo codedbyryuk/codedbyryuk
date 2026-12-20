@@ -103,7 +103,7 @@ A terminal-based Minecraft launcher with Modrinth modpack support.
 
 A showcase of Paper Launcher setups and JSON configs shared by r/PaperLauncher.
 
-`C++` `GAME DEVELOPMENT`
+`Next.Js` `Web development` `community`
 
 <a href="https://github.com/codedbyryuk/paperconfigs"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-F28B35?style=flat-square&logo=github&logoColor=black" /></a>
 
