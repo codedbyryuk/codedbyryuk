@@ -99,13 +99,13 @@ A terminal-based Minecraft launcher with Modrinth modpack support.
 
 ---
 
-### HANGMAN-CPP
+### PAPERCONFIGS
 
-A Hangman game built using C++.
+A showcase of Paper Launcher setups and JSON configs shared by r/PaperLauncher.
 
 `C++` `GAME DEVELOPMENT`
 
-<a href="https://github.com/codedbyryuk/hangman-cpp"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-F28B35?style=flat-square&logo=github&logoColor=black" /></a>
+<a href="https://github.com/codedbyryuk/paperconfigs"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-F28B35?style=flat-square&logo=github&logoColor=black" /></a>
 
 
 
