@@ -20,6 +20,9 @@
 <a href="https://instagram.com/codedbyryuk"><img src="https://img.shields.io/badge/INSTAGRAM-181818?style=for-the-badge&logo=instagram&logoColor=F28B35" /></a>
 &nbsp;
 <a href="https://x.com/codedbyryuk"><img src="https://img.shields.io/badge/X-181818?style=for-the-badge&logo=x&logoColor=F28B35" /></a>
+&nbsp;
+<a href="https://dev.to/codedbyryuk"><img src="https://img.shields.io/badge/DEV-181818?style=for-the-badge&logo=dev.to&logoColor=F28B35" /></a>
+
 
 </div>
 
