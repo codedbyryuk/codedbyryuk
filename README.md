@@ -15,7 +15,7 @@
 
 <a href="https://github.com/codedbyryuk"><img src="https://img.shields.io/badge/GITHUB-181818?style=for-the-badge&logo=github&logoColor=F28B35" /></a>
 &nbsp;
-<a href="https://ryukhere.pages.dev"><img src="https://img.shields.io/badge/PORTFOLIO-F28B35?style=for-the-badge&logo=googlechrome&logoColor=111111" /></a>
+<a href="https://ryuk.is-a.dev"><img src="https://img.shields.io/badge/PORTFOLIO-F28B35?style=for-the-badge&logo=googlechrome&logoColor=111111" /></a>
 &nbsp;
 <a href="https://instagram.com/codedbyryuk"><img src="https://img.shields.io/badge/INSTAGRAM-181818?style=for-the-badge&logo=instagram&logoColor=F28B35" /></a>
 &nbsp;
